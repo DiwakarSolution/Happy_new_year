@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08091c">
+  <meta name="description" content="A personalized New Year 2027 greeting from Diwakar.">
+  <title>Happy New Year 2027 | DIWAKAR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <main class="app-shell" id="top">
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+    <nav class="navbar topbar container">
+      <a class="navbar-brand brand" href="#top"><span class="brand-logo">D</span> DIWAKAR<span
+          class="brand-dot">.</span></a>
+      <button class="btn theme-btn" id="themeToggle" type="button">☀ Light mode</button>
+    </nav>
+
+    <header class="hero container text-center">
+      <div class="eyebrow"><span>✦</span> A NEW BEGINNING • 2027</div>
+      <p class="overline">A LITTLE MAGIC, JUST FOR YOU</p>
+      <h1>HAPPY NEW<br><span>YEAR</span> <em>2027</em></h1>
+      <p class="hero-subtitle">A new year. A fresh start. A thousand reasons to smile.</p>
+      <button class="btn celebrate-btn" id="celebrateBtn">🎉 Celebrate now <span>✦</span></button>
+      <div class="spread-note">✦ &nbsp; SPREAD THE HAPPINESS &nbsp; ✦</div>
+      <span class="floating-star star-one">✺</span><span class="floating-star star-two">✧</span>
+    </header>
+
+    <section class="container greeting-section">
+      <div class="section-heading">
+        <div class="section-icon">🎁</div>
+        <div><small>YOUR PERSONAL GREETING</small>
+          <h2>A wish made for you.</h2>
+        </div>
+      </div>
+      <div class="glass-panel">
+        <div class="message-meta"><span class="live-dot"></span> PERSONALIZED MESSAGE <span class="from-pill"
+            id="fromPill">FROM DIWAKAR</span></div>
+        <div class="greeting-card">
+          <div class="card-stars">✦　✧　✦</div>
+          <h3>Happy New Year<br><span>2027</span></h3>
+          <p class="dear-line">Dear <strong id="recipientPreview">Friend</strong>,</p>
+          <p class="wish-copy" id="wishPreview">May this year bring you fresh opportunities, peaceful moments, good
+            health and beautiful surprises. Keep shining!</p>
+          <p class="signoff">With love &amp; best wishes,<br><strong id="senderPreview">DIWAKAR ❤️</strong></p>
+          <div class="card-footer-note">MAY YOUR YEAR SPARKLE ✨</div>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="senderName" class="form-label">Your name (sender)</label>
+            <input class="form-control custom-input" id="senderName" maxlength="40" placeholder="Enter your name">
+          </div>
+          <div class="col-md-6">
+            <label for="wishSelect" class="form-label">Choose a New Year wish</label>
+            <select class="form-select custom-input" id="wishSelect">
+              <option value="0">Wish 1 — Fresh opportunities</option>
+              <option value="1">Wish 2 — New dreams and chances</option>
+              <option value="2">Wish 3 — Courage, kindness and success</option>
+              <option value="3">Wish 4 — Brighter smiles and goals</option>
+            </select>
+          </div>
+        </div>
+        <div class="d-flex flex-wrap gap-2 mt-3">
+          <button class="btn outline-btn flex-fill" id="copyGreeting">📋 Copy greeting</button>
+          <button class="btn outline-btn flex-fill" id="copyLink">🔗 Copy my link</button>
+        </div>
+        <div class="small status-message mt-2" id="statusMessage" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="container pass-section text-center">
+      <div class="send-icon">💌</div>
+      <small class="section-eyebrow">KEEP THE JOY MOVING</small>
+      <h2>Pass the wish forward!</h2>
+      <p>Send this greeting to a friend. Your name will automatically become the sender on their greeting.</p>
+      <div class="next-form mx-auto">
+        <label for="nextFriend" class="form-label text-start w-100">Who do you want to wish next?</label>
+        <input class="form-control custom-input text-center" id="nextFriend" maxlength="40"
+          placeholder="Enter your friend's name (e.g. Ram)">
+        <button class="btn send-btn w-100 mt-3" id="sendWish">Send New Year wish <span>➜</span></button>
+      </div>
+      <div class="example-chain">Example: Diwakar → Neeraj Kumar → Vikash → Akhil → ...</div>
+    </section>
+
+    <section class="container quote-section text-center">
+      <div class="quote-stars">✦ ✧ ✦</div>
+      <blockquote>“May your days be bright,<br>your heart be light, and your year be extraordinary.”</blockquote>
+      <small>HAVE A BEAUTIFUL 2027</small>
+    </section>
+
+    <footer class="container text-center page-footer">
+      <div class="footer-heart">♥</div>
+      <p>Made with happiness by <strong>DIWAKAR</strong></p>
+      <small>One wish. Many smiles. Pass it on. ✨</small>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
